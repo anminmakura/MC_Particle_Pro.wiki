@@ -9,8 +9,7 @@
 
 STEP1：「MC Particle Settings」内のサブメニュー「汎用的パーティクル設定」を開き、中の「end_rod」と書いているリストをクリックしてみましょう。
 以下の画像のようにパーティクルリストが開けたと思います。
-![Uploading Blender2_1.png…]()
-
+![Blender2_1](https://user-images.githubusercontent.com/39670701/235082446-286c3dc1-d2fe-4f11-8563-56426b7306b8.png)
 
 その後任意のパーティクル名を選択し、MC In-Outputパネル内の「混合パーティクル書き出し」を実行してみましょう。
 (私は「flame」を選びました)
